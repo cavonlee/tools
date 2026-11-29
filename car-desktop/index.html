@@ -15,7 +15,7 @@ p.sub{margin:0;font-size:12.5px;color:#7E8CA3;line-height:1.6}
 <body>
 <header>
   <h1>车机桌面 · 车辆页</h1>
-  <p class="sub">前置发动机 + 前驱 · 电池在车身中间 · 能量流用管道与流动光点表示。数字为示例数据。</p>
+  <p class="sub">前置发动机 + 前驱 · 电池在车身中间 · 顶部一个 EV/HEV 模式标 + 一个电/油驱动标。数字为示例数据。</p>
 </header>
 <section class="wrap"><div class="lbl">车辆页 · 2/3 宽</div>
 <div class="frame" data-w="1220" data-h="942" style="width:1220px;height:942px"><div style="width:1220px;height:942px;box-sizing:border-box;padding:26px;display:flex;flex-direction:column;gap:18px">
@@ -33,158 +33,53 @@ p.sub{margin:0;font-size:12.5px;color:#7E8CA3;line-height:1.6}
     </div>
   </div>
 
-  <!-- 主卡：胎压 + 能量流 -->
+  <!-- 主卡：胎压 + 驱动状态 -->
   <div style="position:relative;background:#101620;border:1px solid #1E2735;border-radius:20px;padding:18px 22px 14px">
-    <div style="display:flex;align-items:baseline;gap:16px">
-      <div style="font-size:16px;font-weight:600">胎压 · 能量流</div>
-      <div style="display:flex;gap:16px;font-size:12px;color:#7E8CA3">
-        <span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:3px;background:#57E39B;border-radius:2px"></span>电驱</span>
-        <span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:3px;background:#5FA8F5;border-radius:2px"></span>发动机发电</span>
-        <span style="display:flex;align-items:center;gap:6px"><span style="width:14px;height:3px;background:#FFB454;border-radius:2px"></span>回充</span>
-      </div>
+    <div style="display:flex;align-items:center;gap:14px">
+      <div style="font-size:16px;font-weight:600">胎压</div>
       <div style="flex:1"></div>
-      <div class="chip" style="background:#12231B;border-color:#1E4030;color:#7DE8B4;font-size:12px">电驱</div>
+      <div style="display:flex;align-items:center;gap:7px;background:#1A2130;border:1px solid #2C3646;border-radius:999px;padding:7px 14px;font-size:13px;color:"><span style="font-size:12px;letter-spacing:.4px;color:#C8D4E6">EV</span><span></span></div><div style="display:flex;align-items:center;gap:7px;background:#12231B;border:1px solid #1E4030;border-radius:999px;padding:7px 14px;font-size:13px;color:#7DE8B4"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h5l-1 8 8-12h-5z" fill="#57E39B"/></svg><span>电驱</span></div>
     </div>
 
-    <!-- 车身俯视 + 四轮胎压 + 能量流 -->
-    <div style="position:relative;height:452px;margin-top:6px">
-
-      <!-- 车身 -->
-      <svg width="262" height="442" viewBox="0 0 240 470" style="position:absolute;left:50%;top:6px;transform:translateX(-50%)" aria-hidden="true"><defs>
-  <linearGradient id="glassG" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#1A2532"/><stop offset="1" stop-color="#0E141C"/>
-  </linearGradient>
-<style>
-  .pipeG { stroke:#57E39B; stroke-width:5; fill:none; stroke-linecap:round; opacity:.35 }
-  .flowG { stroke:#7DF5B4; stroke-width:5; fill:none; stroke-linecap:round;
-           stroke-dasharray:2 16; animation:run .9s linear infinite }
-  .pipeB { stroke:#5FA8F5; stroke-width:5; fill:none; stroke-linecap:round; opacity:.3 }
-  .flowB { stroke:#8CC6FF; stroke-width:5; fill:none; stroke-linecap:round;
-           stroke-dasharray:2 16; animation:run .9s linear infinite }
-  @keyframes run { to { stroke-dashoffset:-36 } }
-</style></defs><g>
-  <!-- 车身线框 -->
-  <path d="M120 16 C150 16 166 30 170 56 L173 96 Q174 106 168 106 L163 106 Q156 132 163 158
-           L173 158 L173 258 Q174 268 168 268 L163 268 Q156 294 163 320 L173 320 L172 372
-           C168 406 150 424 120 424
-           C90 424 72 406 68 372 L67 320 L77 320 Q84 294 77 268 L67 268 L67 258
-           L67 158 L77 158 Q84 132 77 106 L72 106 Q66 106 67 96 L70 56 C74 30 90 16 120 16 Z"
-        fill="#121A24" stroke="#41536B" stroke-width="1.6"/>
-  <!-- 玻璃 -->
-  <path d="M84 92 C 100 80 140 80 156 92 L 150 124 C 136 114 104 114 90 124 Z" fill="url(#glassG)" stroke="#4E6280" stroke-width="1.1"/>
-  <path d="M88 356 C 102 366 138 366 152 356 L 156 332 C 140 341 100 341 84 332 Z" fill="url(#glassG)" stroke="#4E6280" stroke-width="1.1"/>
-
-  <!-- 前轮 / 后轮 -->
+    <div style="position:relative;height:452px;margin-top:10px">
+      <svg width="262" height="442" viewBox="0 0 240 470" style="position:absolute;left:50%;top:6px;transform:translateX(-50%)" aria-hidden="true">
+  <path d="M120 16 C150 16 166 30 170 56 L173 96 Q174 106 168 106 L163 106 Q156 132 163 158 L173 158 L173 258 Q174 268 168 268 L163 268 Q156 294 163 320 L173 320 L172 372 C168 406 150 424 120 424 C90 424 72 406 68 372 L67 320 L77 320 Q84 294 77 268 L67 268 L67 258 L67 158 L77 158 Q84 132 77 106 L72 106 Q66 106 67 96 L70 56 C74 30 90 16 120 16 Z" fill="#121A24" stroke="#41536B" stroke-width="1.6"/>
+  <path d="M84 92 C 100 80 140 80 156 92 L 150 124 C 136 114 104 114 90 124 Z" fill="#101821" stroke="#4E6280" stroke-width="1.1"/>
+  <path d="M88 356 C 102 366 138 366 152 356 L 156 332 C 140 341 100 341 84 332 Z" fill="#101821" stroke="#4E6280" stroke-width="1.1"/>
   <rect x="34" y="100" width="30" height="76" rx="12" fill="#0C1118" stroke="#3D4C60" stroke-width="1.2"/>
   <rect x="176" y="100" width="30" height="76" rx="12" fill="#0C1118" stroke="#3D4C60" stroke-width="1.2"/>
   <rect x="34" y="262" width="30" height="76" rx="12" fill="#0C1118" stroke="#3D4C60" stroke-width="1.2"/>
   <rect x="176" y="262" width="30" height="76" rx="12" fill="#0C1118" stroke="#3D4C60" stroke-width="1.2"/>
-
-  <!-- 前轴 -->
-  <rect x="62" y="146" width="116" height="8" rx="4" fill="#233044" stroke="#3A4B62" stroke-width="1"/>
-
-  <!-- 管道：电池 → 电机 -->
-  <path class="pipeG" d="M120 206 L120 150"/>
-  <path class="flowG" d="M120 206 L120 150"/>
-  <!-- 管道：电机 → 前轴 -->
-  <path class="pipeG" d="M156 132 L156 146"/>
-  <path class="flowG" d="M156 132 L156 146"/>
-  <!-- 管道：发动机 → 前轴 -->
-  <path class="pipeB" d="M84 132 L84 146"/>
-  <!-- 前轴 → 左右前轮 -->
-  <path class="pipeG" d="M68 150 L64 140"/>
-  <path class="flowG" d="M68 150 L64 140"/>
-  <path class="pipeG" d="M172 150 L176 140"/>
-  <path class="flowG" d="M172 150 L176 140"/>
-  <!-- 后轮（非驱动）：虚线 -->
-  <path d="M70 300 L64 300" stroke="#2B3A4C" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 6"/>
-  <path d="M170 300 L176 300" stroke="#2B3A4C" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 6"/>
-
-  <!-- 节点 -->
-  <g>
-    <rect x="64" y="96" width="52" height="36" rx="9" fill="#141C27" stroke="#33415A" stroke-width="1.2"/>
-    <text x="90" y="119" font-size="12" fill="#9FB2CC" text-anchor="middle" font-family="system-ui,'PingFang SC'">发动机</text>
-  </g>
-  <g>
-    <rect x="132" y="96" width="52" height="36" rx="9" fill="#101E30" stroke="#2E5D8C" stroke-width="1.2"/>
-    <text x="158" y="119" font-size="12" fill="#9CD0FF" text-anchor="middle" font-family="system-ui,'PingFang SC'">电机</text>
-  </g>
-  <g>
-    <rect x="92" y="206" width="56" height="46" rx="10" fill="#0F2A21" stroke="#2C6B4E" stroke-width="1.2"/>
-    <text x="120" y="226" font-size="11" fill="#7DE8B4" text-anchor="middle" font-family="system-ui,'PingFang SC'">电池</text>
-    <text x="120" y="243" font-size="15" fill="#EAF7F0" text-anchor="middle" font-family="system-ui">71%</text>
-  </g>
-</g></svg>
-
-      <!-- 能量流箭头（独立元素） -->
-      <svg width="40" height="120" viewBox="0 0 40 120" style="position:absolute;left:50%;top:120px;transform:translateX(-50%)" aria-hidden="true">
-        <path d="M20 4 L20 96" stroke="#57E39B" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M12 88 L20 104 L28 88" fill="none" stroke="#57E39B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="120" height="46" viewBox="0 0 120 46" style="position:absolute;left:calc(50% - 128px);top:262px" aria-hidden="true">
-        <path d="M4 23 L96 23" stroke="#5FA8F5" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M86 15 L102 23 L86 31" fill="none" stroke="#5FA8F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="46" height="110" viewBox="0 0 46 110" style="position:absolute;left:calc(50% - 150px);top:164px" aria-hidden="true">
-        <path d="M23 106 L23 16" stroke="#5FA8F5" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M15 26 L23 8 L31 26" fill="none" stroke="#5FA8F5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <!-- 电机 → 四轮 -->
-      <svg width="120" height="90" viewBox="0 0 120 90" style="position:absolute;left:calc(50% - 60px);top:150px" aria-hidden="true">
-        <path d="M12 78 L96 12" stroke="#57E39B" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M84 12 L100 8 L96 24" fill="none" stroke="#57E39B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="120" height="90" viewBox="0 0 120 90" style="position:absolute;left:calc(50% - 60px);top:150px;transform:scaleX(-1)" aria-hidden="true">
-        <path d="M12 78 L96 12" stroke="#57E39B" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M84 12 L100 8 L96 24" fill="none" stroke="#57E39B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="120" height="90" viewBox="0 0 120 90" style="position:absolute;left:calc(50% - 60px);top:300px" aria-hidden="true">
-        <path d="M12 12 L96 78" stroke="#57E39B" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M84 78 L100 82 L96 66" fill="none" stroke="#57E39B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="120" height="90" viewBox="0 0 120 90" style="position:absolute;left:calc(50% - 60px);top:300px;transform:scaleX(-1)" aria-hidden="true">
-        <path d="M12 12 L96 78" stroke="#57E39B" stroke-width="2.5" stroke-linecap="round"/>
-        <path d="M84 78 L100 82 L96 66" fill="none" stroke="#57E39B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-
-      <!-- 节点：电池 / 发动机 / 电机 -->
-      <div style="position:absolute;left:50%;top:34px;transform:translateX(-50%);width:132px;height:76px;border-radius:14px;background:#0F2A21;border:1px solid #2C6B4E;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px">
-        <div style="font-size:12px;color:#7DE8B4">电池</div>
-        <div class="num" style="font-size:24px;font-weight:650;color:#EAF7F0">71<span style="font-size:13px;color:#7DE8B4">%</span></div>
-      </div>
-      <div style="position:absolute;left:calc(50% - 156px);top:250px;width:104px;height:66px;border-radius:14px;background:#131A25;border:1px solid #33415A;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px">
-        <div style="font-size:12px;color:#8FA3C0">发动机</div>
-        <div style="font-size:11px;color:#5C6A82">未启动</div>
-      </div>
-      <div style="position:absolute;left:calc(50% + 52px);top:250px;width:104px;height:66px;border-radius:14px;background:#101E30;border:1px solid #2E5D8C;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px">
-        <div style="font-size:12px;color:#8CC4F5">电机</div>
-        <div class="num" style="font-size:15px;font-weight:600;color:#D8EBFF">8 kW</div>
-      </div>
+  <rect x="62" y="146" width="116" height="7" rx="3.5" fill="#233044" stroke="#3A4B62"/>
+  <rect x="92" y="206" width="56" height="46" rx="10" fill="#0F2A21" stroke="#2C6B4E" stroke-width="1.2"/>
+  <text x="120" y="226" font-size="11" fill="#7DE8B4" text-anchor="middle" font-family="system-ui,'PingFang SC'">电池</text>
+  <text x="120" y="243" font-size="15" fill="#EAF7F0" text-anchor="middle" font-family="system-ui">71%</text>
+</svg>
 
       <!-- 四轮胎压 -->
-      <div style="position:absolute;left:calc(50% - 250px);top:44px;text-align:right;width:104px">
+      <div style="position:absolute;left:calc(50% - 268px);top:44px;text-align:right;width:120px">
         <div style="font-size:12px;color:#7E8CA3">左前</div>
         <div class="num" style="font-size:26px;font-weight:650">252<span style="font-size:12px;color:#7E8CA3;margin-left:4px">kPa</span></div>
         <div style="height:4px;border-radius:2px;background:#57E39B;margin-top:6px"></div>
       </div>
-      <div style="position:absolute;left:calc(50% + 146px);top:44px;width:104px">
+      <div style="position:absolute;left:calc(50% + 150px);top:44px;width:120px">
         <div style="font-size:12px;color:#7E8CA3">右前</div>
         <div class="num" style="font-size:26px;font-weight:650">252<span style="font-size:12px;color:#7E8CA3;margin-left:4px">kPa</span></div>
         <div style="height:4px;border-radius:2px;background:#57E39B;margin-top:6px"></div>
       </div>
-      <div style="position:absolute;left:calc(50% - 250px);top:300px;text-align:right;width:104px">
+      <div style="position:absolute;left:calc(50% - 268px);top:300px;text-align:right;width:120px">
         <div style="font-size:12px;color:#7E8CA3">左后</div>
         <div class="num" style="font-size:26px;font-weight:650">251<span style="font-size:12px;color:#7E8CA3;margin-left:4px">kPa</span></div>
         <div style="height:4px;border-radius:2px;background:#57E39B;margin-top:6px"></div>
       </div>
-      <div style="position:absolute;left:calc(50% + 146px);top:300px;width:104px">
+      <div style="position:absolute;left:calc(50% + 150px);top:300px;width:120px">
         <div style="font-size:12px;color:#7E8CA3">右后</div>
         <div class="num" style="font-size:26px;font-weight:650">255<span style="font-size:12px;color:#7E8CA3;margin-left:4px">kPa</span></div>
         <div style="height:4px;border-radius:2px;background:#FFB454;margin-top:6px"></div>
       </div>
 
       <!-- 右侧读数 -->
-      <div style="position:absolute;right:0;top:118px;width:150px;display:flex;flex-direction:column;gap:12px">
+      <div style="position:absolute;right:0;top:110px;width:150px;display:flex;flex-direction:column;gap:12px">
         <div style="background:#141A23;border:1px solid #232C3A;border-radius:12px;padding:10px 12px">
           <div style="font-size:11px;color:#7E8CA3">纯电续航</div>
           <div class="num" style="font-size:22px;font-weight:650">76<span style="font-size:12px;color:#7E8CA3;margin-left:3px">km</span></div>
@@ -200,14 +95,14 @@ p.sub{margin:0;font-size:12.5px;color:#7E8CA3;line-height:1.6}
       </div>
 
       <!-- 左侧读数 -->
-      <div style="position:absolute;left:0;top:118px;width:150px;display:flex;flex-direction:column;gap:12px">
+      <div style="position:absolute;left:0;top:110px;width:150px;display:flex;flex-direction:column;gap:12px">
         <div style="background:#141A23;border:1px solid #232C3A;border-radius:12px;padding:10px 12px">
           <div style="font-size:11px;color:#7E8CA3">轮胎状态</div>
           <div style="font-size:15px;font-weight:600;color:#7DE8B4">正常</div>
         </div>
         <div style="background:#141A23;border:1px solid #232C3A;border-radius:12px;padding:10px 12px">
-          <div style="font-size:11px;color:#7E8CA3">回充 / 放电</div>
-          <div class="num" style="font-size:15px;font-weight:600">12 / 8 <span style="font-size:11px;color:#7E8CA3">kW</span></div>
+          <div style="font-size:11px;color:#7E8CA3">驱动形式</div>
+          <div style="font-size:15px;font-weight:600">前轮驱动</div>
         </div>
         <div style="background:#141A23;border:1px solid #232C3A;border-radius:12px;padding:10px 12px">
           <div style="font-size:11px;color:#7E8CA3">电池温度</div>
@@ -275,148 +170,50 @@ p.sub{margin:0;font-size:12.5px;color:#7E8CA3;line-height:1.6}
     <div style="background:#1A2130;border:1px solid #2C3646;border-radius:10px;padding:7px 12px;font-size:12px;color:#D6DFEF">车辆设置</div>
   </div>
 
-  <!-- 胎压 + 能量流 -->
-  <div style="background:#101620;border:1px solid #1E2735;border-radius:16px;padding:12px 14px 8px">
-    <div style="display:flex;align-items:baseline;justify-content:space-between">
-      <div style="font-size:13px;font-weight:600">胎压 · 能量流</div>
-      <div style="font-size:10px;color:#7E8CA3">绿 电驱 · 蓝 发电</div>
+  <!-- 胎压 + 驱动状态 -->
+  <div style="background:#101620;border:1px solid #1E2735;border-radius:16px;padding:12px 14px 10px">
+    <div style="display:flex;align-items:center;gap:8px;margin-bottom:8px">
+      <div style="font-size:13px;font-weight:600">胎压</div>
+      <div style="flex:1"></div>
+      <div style="display:flex;align-items:center;gap:7px;background:#1A2130;border:1px solid #2C3646;border-radius:999px;padding:7px 14px;font-size:13px;color:"><span style="font-size:12px;letter-spacing:.4px;color:#C8D4E6">EV</span><span></span></div><div style="display:flex;align-items:center;gap:7px;background:#12231B;border:1px solid #1E4030;border-radius:999px;padding:7px 14px;font-size:13px;color:#7DE8B4"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h5l-1 8 8-12h-5z" fill="#57E39B"/></svg><span>电驱</span></div>
     </div>
 
-    <div style="position:relative;height:374px;margin-top:8px">
-      <!-- 车身 -->
-      <svg width="198" height="340" viewBox="0 0 240 470" style="position:absolute;left:50%;top:6px;transform:translateX(-50%)" aria-hidden="true"><defs>
-  <linearGradient id="glassG" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#1A2532"/><stop offset="1" stop-color="#0E141C"/>
-  </linearGradient>
-<style>
-  .pipeG { stroke:#57E39B; stroke-width:5; fill:none; stroke-linecap:round; opacity:.35 }
-  .flowG { stroke:#7DF5B4; stroke-width:5; fill:none; stroke-linecap:round;
-           stroke-dasharray:2 16; animation:run .9s linear infinite }
-  .pipeB { stroke:#5FA8F5; stroke-width:5; fill:none; stroke-linecap:round; opacity:.3 }
-  .flowB { stroke:#8CC6FF; stroke-width:5; fill:none; stroke-linecap:round;
-           stroke-dasharray:2 16; animation:run .9s linear infinite }
-  @keyframes run { to { stroke-dashoffset:-36 } }
-</style></defs><g>
-  <!-- 车身线框 -->
-  <path d="M120 16 C150 16 166 30 170 56 L173 96 Q174 106 168 106 L163 106 Q156 132 163 158
-           L173 158 L173 258 Q174 268 168 268 L163 268 Q156 294 163 320 L173 320 L172 372
-           C168 406 150 424 120 424
-           C90 424 72 406 68 372 L67 320 L77 320 Q84 294 77 268 L67 268 L67 258
-           L67 158 L77 158 Q84 132 77 106 L72 106 Q66 106 67 96 L70 56 C74 30 90 16 120 16 Z"
-        fill="#121A24" stroke="#41536B" stroke-width="1.6"/>
-  <!-- 玻璃 -->
-  <path d="M84 92 C 100 80 140 80 156 92 L 150 124 C 136 114 104 114 90 124 Z" fill="url(#glassG)" stroke="#4E6280" stroke-width="1.1"/>
-  <path d="M88 356 C 102 366 138 366 152 356 L 156 332 C 140 341 100 341 84 332 Z" fill="url(#glassG)" stroke="#4E6280" stroke-width="1.1"/>
-
-  <!-- 前轮 / 后轮 -->
+    <div style="position:relative;height:374px">
+      <svg width="198" height="340" viewBox="0 0 240 470" style="position:absolute;left:50%;top:4px;transform:translateX(-50%)" aria-hidden="true">
+  <path d="M120 16 C150 16 166 30 170 56 L173 96 Q174 106 168 106 L163 106 Q156 132 163 158 L173 158 L173 258 Q174 268 168 268 L163 268 Q156 294 163 320 L173 320 L172 372 C168 406 150 424 120 424 C90 424 72 406 68 372 L67 320 L77 320 Q84 294 77 268 L67 268 L67 258 L67 158 L77 158 Q84 132 77 106 L72 106 Q66 106 67 96 L70 56 C74 30 90 16 120 16 Z" fill="#121A24" stroke="#41536B" stroke-width="1.6"/>
+  <path d="M84 92 C 100 80 140 80 156 92 L 150 124 C 136 114 104 114 90 124 Z" fill="#101821" stroke="#4E6280" stroke-width="1.1"/>
+  <path d="M88 356 C 102 366 138 366 152 356 L 156 332 C 140 341 100 341 84 332 Z" fill="#101821" stroke="#4E6280" stroke-width="1.1"/>
   <rect x="34" y="100" width="30" height="76" rx="12" fill="#0C1118" stroke="#3D4C60" stroke-width="1.2"/>
   <rect x="176" y="100" width="30" height="76" rx="12" fill="#0C1118" stroke="#3D4C60" stroke-width="1.2"/>
   <rect x="34" y="262" width="30" height="76" rx="12" fill="#0C1118" stroke="#3D4C60" stroke-width="1.2"/>
   <rect x="176" y="262" width="30" height="76" rx="12" fill="#0C1118" stroke="#3D4C60" stroke-width="1.2"/>
+  <rect x="62" y="146" width="116" height="7" rx="3.5" fill="#233044" stroke="#3A4B62"/>
+  <rect x="92" y="206" width="56" height="46" rx="10" fill="#0F2A21" stroke="#2C6B4E" stroke-width="1.2"/>
+  <text x="120" y="226" font-size="11" fill="#7DE8B4" text-anchor="middle" font-family="system-ui,'PingFang SC'">电池</text>
+  <text x="120" y="243" font-size="15" fill="#EAF7F0" text-anchor="middle" font-family="system-ui">71%</text>
+</svg>
 
-  <!-- 前轴 -->
-  <rect x="62" y="146" width="116" height="8" rx="4" fill="#233044" stroke="#3A4B62" stroke-width="1"/>
-
-  <!-- 管道：电池 → 电机 -->
-  <path class="pipeG" d="M120 206 L120 150"/>
-  <path class="flowG" d="M120 206 L120 150"/>
-  <!-- 管道：电机 → 前轴 -->
-  <path class="pipeG" d="M156 132 L156 146"/>
-  <path class="flowG" d="M156 132 L156 146"/>
-  <!-- 管道：发动机 → 前轴 -->
-  <path class="pipeB" d="M84 132 L84 146"/>
-  <!-- 前轴 → 左右前轮 -->
-  <path class="pipeG" d="M68 150 L64 140"/>
-  <path class="flowG" d="M68 150 L64 140"/>
-  <path class="pipeG" d="M172 150 L176 140"/>
-  <path class="flowG" d="M172 150 L176 140"/>
-  <!-- 后轮（非驱动）：虚线 -->
-  <path d="M70 300 L64 300" stroke="#2B3A4C" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 6"/>
-  <path d="M170 300 L176 300" stroke="#2B3A4C" stroke-width="4" stroke-linecap="round" stroke-dasharray="3 6"/>
-
-  <!-- 节点 -->
-  <g>
-    <rect x="64" y="96" width="52" height="36" rx="9" fill="#141C27" stroke="#33415A" stroke-width="1.2"/>
-    <text x="90" y="119" font-size="12" fill="#9FB2CC" text-anchor="middle" font-family="system-ui,'PingFang SC'">发动机</text>
-  </g>
-  <g>
-    <rect x="132" y="96" width="52" height="36" rx="9" fill="#101E30" stroke="#2E5D8C" stroke-width="1.2"/>
-    <text x="158" y="119" font-size="12" fill="#9CD0FF" text-anchor="middle" font-family="system-ui,'PingFang SC'">电机</text>
-  </g>
-  <g>
-    <rect x="92" y="206" width="56" height="46" rx="10" fill="#0F2A21" stroke="#2C6B4E" stroke-width="1.2"/>
-    <text x="120" y="226" font-size="11" fill="#7DE8B4" text-anchor="middle" font-family="system-ui,'PingFang SC'">电池</text>
-    <text x="120" y="243" font-size="15" fill="#EAF7F0" text-anchor="middle" font-family="system-ui">71%</text>
-  </g>
-</g></svg>
-
-      <!-- 箭头 -->
-      <svg width="34" height="86" viewBox="0 0 34 86" style="position:absolute;left:50%;top:92px;transform:translateX(-50%)" aria-hidden="true">
-        <path d="M17 2 L17 66" stroke="#57E39B" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M10 58 L17 74 L24 58" fill="none" stroke="#57E39B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="92" height="40" viewBox="0 0 92 40" style="position:absolute;left:calc(50% - 100px);top:214px" aria-hidden="true">
-        <path d="M2 20 L68 20" stroke="#5FA8F5" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M60 13 L74 20 L60 27" fill="none" stroke="#5FA8F5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="40" height="86" viewBox="0 0 40 86" style="position:absolute;left:calc(50% - 124px);top:130px" aria-hidden="true">
-        <path d="M20 82 L20 18" stroke="#5FA8F5" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M13 26 L20 10 L27 26" fill="none" stroke="#5FA8F5" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="96" height="74" viewBox="0 0 96 74" style="position:absolute;left:calc(50% - 48px);top:120px" aria-hidden="true">
-        <path d="M10 62 L74 12" stroke="#57E39B" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M64 12 L78 8 L74 22" fill="none" stroke="#57E39B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="96" height="74" viewBox="0 0 96 74" style="position:absolute;left:calc(50% - 48px);top:120px;transform:scaleX(-1)" aria-hidden="true">
-        <path d="M10 62 L74 12" stroke="#57E39B" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M64 12 L78 8 L74 22" fill="none" stroke="#57E39B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="96" height="74" viewBox="0 0 96 74" style="position:absolute;left:calc(50% - 48px);top:242px" aria-hidden="true">
-        <path d="M10 12 L74 62" stroke="#57E39B" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M64 62 L78 66 L74 52" fill="none" stroke="#57E39B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <svg width="96" height="74" viewBox="0 0 96 74" style="position:absolute;left:calc(50% - 48px);top:242px;transform:scaleX(-1)" aria-hidden="true">
-        <path d="M10 12 L74 62" stroke="#57E39B" stroke-width="2.2" stroke-linecap="round"/>
-        <path d="M64 62 L78 66 L74 52" fill="none" stroke="#57E39B" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-
-      <!-- 节点 -->
-      <div style="position:absolute;left:50%;top:26px;transform:translateX(-50%);width:104px;height:62px;border-radius:12px;background:#0F2A21;border:1px solid #2C6B4E;display:flex;flex-direction:column;align-items:center;justify-content:center">
-        <div style="font-size:11px;color:#7DE8B4">电池</div>
-        <div class="num" style="font-size:20px;font-weight:650">71<span style="font-size:11px;color:#7DE8B4">%</span></div>
-      </div>
-      <div style="position:absolute;left:calc(50% - 122px);top:206px;width:86px;height:56px;border-radius:12px;background:#131A25;border:1px solid #33415A;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px">
-        <div style="font-size:11px;color:#8FA3C0">发动机</div>
-        <div style="font-size:10px;color:#5C6A82">未启动</div>
-      </div>
-      <div style="position:absolute;left:calc(50% + 36px);top:206px;width:86px;height:56px;border-radius:12px;background:#101E30;border:1px solid #2E5D8C;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px">
-        <div style="font-size:11px;color:#8CC4F5">电机</div>
-        <div class="num" style="font-size:13px;font-weight:600;color:#D8EBFF">8 kW</div>
-      </div>
-
-      <!-- 胎压 -->
-      <div style="position:absolute;left:0;top:30px;width:86px;text-align:right">
+      <div style="position:absolute;left:0;top:34px;width:92px;text-align:right">
         <div style="font-size:10px;color:#7E8CA3">左前</div>
-        <div class="num" style="font-size:20px;font-weight:650">252</div>
+        <div class="num" style="font-size:21px;font-weight:650">252</div>
         <div style="height:3px;border-radius:2px;background:#57E39B;margin-top:4px"></div>
       </div>
-      <div style="position:absolute;right:0;top:30px;width:86px">
+      <div style="position:absolute;right:0;top:34px;width:92px">
         <div style="font-size:10px;color:#7E8CA3">右前</div>
-        <div class="num" style="font-size:20px;font-weight:650">252</div>
+        <div class="num" style="font-size:21px;font-weight:650">252</div>
         <div style="height:3px;border-radius:2px;background:#57E39B;margin-top:4px"></div>
       </div>
-      <div style="position:absolute;left:0;top:240px;width:86px;text-align:right">
+      <div style="position:absolute;left:0;top:240px;width:92px;text-align:right">
         <div style="font-size:10px;color:#7E8CA3">左后</div>
-        <div class="num" style="font-size:20px;font-weight:650">251</div>
+        <div class="num" style="font-size:21px;font-weight:650">251</div>
         <div style="height:3px;border-radius:2px;background:#57E39B;margin-top:4px"></div>
       </div>
-      <div style="position:absolute;right:0;top:240px;width:86px">
+      <div style="position:absolute;right:0;top:240px;width:92px">
         <div style="font-size:10px;color:#7E8CA3">右后</div>
-        <div class="num" style="font-size:20px;font-weight:650">255</div>
+        <div class="num" style="font-size:21px;font-weight:650">255</div>
         <div style="height:3px;border-radius:2px;background:#FFB454;margin-top:4px"></div>
       </div>
 
-      <!-- 底部读数 -->
       <div style="position:absolute;left:50%;bottom:0;transform:translateX(-50%);display:flex;gap:8px">
         <div style="background:#141A23;border:1px solid #232C3A;border-radius:9px;padding:6px 10px;text-align:center">
           <div style="font-size:10px;color:#7E8CA3">续航</div>
