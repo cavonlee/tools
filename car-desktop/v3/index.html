@@ -14,382 +14,294 @@ p.sub{margin:0;font-size:12.5px;color:#7E8CA3;line-height:1.7}
 </style></head>
 <body>
 <header>
-  <h1>车机桌面 · 车辆页 v3</h1>
-  <p class="sub">去掉标题行 · 胎压四个数向中间聚、温度小字在外侧 · 电量油量双横条 · 里程进能量卡。数字为示例数据。</p>
+  <h1>车机桌面 · 车辆页 v4</h1>
+  <p class="sub">拆成小卡片：能量（电量+油量）| 电池 · 胎压（无方位标签、异常标红）· 音乐 · 车辆控制。数字为示例数据。</p>
 </header>
 <section class="wrap"><div class="lbl">1/3 · 深色</div>
-<div class="frame" data-w="610" data-h="942" style="width:610px;height:942px"><div style="width:610px;height:942px;box-sizing:border-box;padding:14px;background:#070A0F;display:flex;flex-direction:column;gap:12px">
-  <div style="flex:1;display:grid;grid-template-rows:repeat(4,minmax(0,1fr));gap:12px;min-height:0">
-    <div class="card" style="padding:13px 16px;display:flex;flex-direction:column;gap:9px">
-      <div style="display:flex;align-items:center;gap:7px">
+<div class="frame" data-w="610" data-h="942" style="width:610px;height:942px"><div style="width:610px;height:942px;box-sizing:border-box;padding:13px;background:#070A0F;display:flex;flex-direction:column;min-height:0">
+  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.15fr .95fr .8fr;gap:11px;min-height:0">
+    <div class="card" style="padding:13px 15px;display:flex;flex-direction:column;gap:9px">
+      <div style="display:flex;align-items:center;gap:6px">
         <div class="lab-b">能量</div>
-        <div style="background:#131A24;border:1px solid #24303F;border-radius:999px;padding:3px 11px;font-size:11px;color:#C3D0E4">EV</div>
-        <div style="background:#0E2A20;border:1px solid #2C6B4E;border-radius:999px;padding:3px 11px;font-size:11px;color:#7DE8B4;display:flex;align-items:center;gap:4px"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h5l-1 8 8-12h-5z" fill="#57E39B"/></svg>电驱</div>
-      </div>
-      <div style="display:flex;gap:18px">
-        <div style="flex:1;min-width:0">
-          <div style="display:flex;align-items:baseline;gap:8px">
-            <span style="font-size:10px;color:#76869D">电量</span>
-            <span class="num" style="font-size:25px;font-weight:660;color:#7DE8B4">35%</span>
-          </div>
-          <div style="height:7px;border-radius:4px;background:#161C25;overflow:hidden;margin-top:5px">
-            <div style="width:35%;height:100%;background:#57E39B"></div>
-          </div>
-        </div>
-        <div style="flex:1;min-width:0">
-          <div style="display:flex;align-items:baseline;gap:8px">
-            <span style="font-size:10px;color:#76869D">油量</span>
-            <span class="num" style="font-size:25px;font-weight:660;color:#FFC978">57%</span>
-          </div>
-          <div style="height:7px;border-radius:4px;background:#161C25;overflow:hidden;margin-top:5px">
-            <div style="width:57%;height:100%;background:#FFB454"></div>
-          </div>
+        <div style="margin-left:auto;display:flex;gap:5px">
+          <div style="background:#131A24;border:1px solid #24303F;border-radius:999px;padding:2px 9px;font-size:10px;color:#C3D0E4">EV</div>
+          <div style="background:#0E2A20;border:1px solid #2C6B4E;border-radius:999px;padding:2px 9px;font-size:10px;color:#7DE8B4;display:flex;align-items:center;gap:3px"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h5l-1 8 8-12h-5z" fill="#57E39B"/></svg>电驱</div>
         </div>
       </div>
-      <div style="display:flex;gap:22px;margin-top:auto">
-        <div><div style="font-size:10px;color:#76869D">总里程</div><div class="num" style="font-size:11px;font-weight:600;color:#EAF0FA">94956 km</div></div>
-        <div><div style="font-size:10px;color:#76869D">EV 里程</div><div class="num" style="font-size:11px;font-weight:600;color:#EAF0FA">— km</div></div>
-        <div><div style="font-size:10px;color:#76869D">综合续航</div><div class="num" style="font-size:11px;font-weight:600;color:#EAF0FA">649 km</div></div>
+      <div>
+        <div style="display:flex;align-items:baseline;gap:7px"><span style="font-size:10px;color:#76869D">电量</span><span class="num" style="font-size:26px;font-weight:660;color:#7DE8B4">35%</span></div>
+        <div style="height:7px;border-radius:4px;background:#161C25;overflow:hidden;margin-top:4px"><div style="width:35%;height:100%;background:#57E39B"></div></div>
+      </div>
+      <div>
+        <div style="display:flex;align-items:baseline;gap:7px"><span style="font-size:10px;color:#76869D">油量</span><span class="num" style="font-size:26px;font-weight:660;color:#FFC978">57%</span></div>
+        <div style="height:7px;border-radius:4px;background:#161C25;overflow:hidden;margin-top:4px"><div style="width:57%;height:100%;background:#FFB454"></div></div>
       </div>
     </div>
-
-    <div class="card" style="padding:12px 16px;display:flex;flex-direction:column;gap:8px">
-      <div style="display:flex;align-items:center;gap:8px">
-        <div class="lab-b">状态</div>
-        <div style="display:flex;align-items:center;gap:5px;margin-left:auto"><span style="width:6px;height:6px;border-radius:50%;background:#57E39B"></span><span style="font-size:10px;color:#7DE8B4">正常</span></div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:6px">
-      <div style="display:flex;align-items:center">
-        <span style="font-size:10px;color:#76869D;width:26px">左前</span>
-        <span class="num" style="font-size:11px;color:#76869D">32°</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:24px;font-weight:660;color:#EAF0FA">264</span>
-        <span style="width:28px"></span>
-        <span class="num" style="font-size:24px;font-weight:660;color:#EAF0FA">269</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:11px;color:#76869D">31°</span>
-        <span style="font-size:10px;color:#76869D;width:26px;text-align:right">右前</span>
-      </div>
-      <div style="display:flex;align-items:center">
-        <span style="font-size:10px;color:#76869D;width:26px">左后</span>
-        <span class="num" style="font-size:11px;color:#76869D">33°</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:24px;font-weight:660;color:#FFC978">259</span>
-        <span style="width:28px"></span>
-        <span class="num" style="font-size:24px;font-weight:660;color:#FFC978">259</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:11px;color:#76869D">34°</span>
-        <span style="font-size:10px;color:#76869D;width:26px;text-align:right">右后</span>
-      </div>
-      </div>
-      <div style="height:1px;background:#18222F"></div>
-      <div style="display:flex;flex-wrap:wrap;gap:10px">
-        <div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:10px;color:#76869D;width:40px">温度</span><span class="num" style="font-size:16px;font-weight:660;color:#EAF0FA">35°C</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:10px;color:#76869D;width:40px">12V</span><span class="num" style="font-size:16px;font-weight:660;color:#EAF0FA">13.6V</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:10px;color:#76869D;width:40px">健康度</span><span class="num" style="font-size:16px;font-weight:660;color:#EAF0FA">100%</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:10px;color:#76869D;width:40px">压差</span><span class="num" style="font-size:16px;font-weight:660;color:#EAF0FA">0mV</span></div>
+    <div class="card" style="padding:13px 15px;display:flex;flex-direction:column;gap:4px">
+      <div class="lab-b" style="margin-bottom:2px">电池</div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:10px;color:#76869D">温度</span><span class="num" style="font-size:17px;font-weight:660;color:#EAF0FA;margin-left:auto">35°C</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:10px;color:#76869D">12V</span><span class="num" style="font-size:17px;font-weight:660;color:#EAF0FA;margin-left:auto">13.6V</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:10px;color:#76869D">健康度</span><span class="num" style="font-size:17px;font-weight:660;color:#EAF0FA;margin-left:auto">100%</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:10px;color:#76869D">压差</span><span class="num" style="font-size:17px;font-weight:660;color:#EAF0FA;margin-left:auto">0mV</span></div>
+    </div>
+    <div class="card" style="padding:13px 15px;display:flex;flex-direction:column;gap:6px">
+      <div style="display:flex;align-items:center"><div class="lab-b">胎压</div><div style="margin-left:auto;font-size:10px;color:#76869D">kPa · °C</div></div>
+      <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:4px">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:25px;font-weight:660;color:#EAF0FA">264</div>
+          <div class="num" style="font-size:11px;color:#76869D">32°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:25px;font-weight:660;color:#EAF0FA">269</div>
+          <div class="num" style="font-size:11px;color:#76869D">31°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:25px;font-weight:660;color:#EAF0FA">259</div>
+          <div class="num" style="font-size:11px;color:#76869D">33°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:25px;font-weight:660;color:#FF6B6B">259</div>
+          <div class="num" style="font-size:11px;color:#76869D">34°</div>
+        </div>
       </div>
     </div>
-
-    <div class="card" style="padding:13px 16px;display:flex;align-items:center;gap:13px">
-      <div style="width:64px;height:64px;border-radius:12px;background:#101822;border:1px solid #18222F;flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;color:#76869D">封面</div>
+    <div class="card" style="padding:13px 15px;display:flex;align-items:center;gap:12px">
+      <div style="width:58px;height:58px;border-radius:12px;background:#101822;border:1px solid #18222F;flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;color:#76869D">封面</div>
       <div style="flex:1;min-width:0">
         <div style="font-size:10px;color:#76869D">正在播放</div>
-        <div style="font-size:16px;font-weight:600;color:#EAF0FA;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">未在播放</div>
+        <div style="font-size:15px;font-weight:600;color:#EAF0FA;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">未在播放</div>
         <div style="height:4px;border-radius:2px;background:#161C25;margin-top:8px"><div style="width:0%;height:100%;background:#57E39B;border-radius:2px"></div></div>
         <div class="num" style="font-size:10px;color:#76869D;margin-top:4px">00:00 / 00:00</div>
       </div>
-      <div style="display:flex;align-items:center;gap:10px;flex:none">
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h2.2v14H7zM19 5v14L9.6 12z" fill="#C3D0E4"/></svg>
-        <div style="width:40px;height:40px;border-radius:50%;background:#57E39B;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#FFFFFF"/></svg></div>
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.8 5H17v14h-2.2zM5 5v14l9.4-7z" fill="#C3D0E4"/></svg>
+      <div style="display:flex;align-items:center;gap:9px;flex:none">
+        <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h2.2v14H7zM19 5v14L9.6 12z" fill="#C3D0E4"/></svg>
+        <div style="width:38px;height:38px;border-radius:50%;background:#57E39B;display:flex;align-items:center;justify-content:center"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#FFFFFF"/></svg></div>
+        <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.8 5H17v14h-2.2zM5 5v14l9.4-7z" fill="#C3D0E4"/></svg>
       </div>
     </div>
-
-    <div class="card" style="padding:12px 16px;display:flex;flex-direction:column;gap:8px">
-      <div style="display:flex;align-items:center;gap:8px"><div class="lab-b">车辆控制</div><div style="font-size:11px;color:#76869D;margin-left:auto">长按自定义</div></div>
+    <div style="grid-column:span 2;min-height:0">
+    <div class="card" style="padding:13px 15px;display:flex;flex-direction:column;gap:8px">
+      <div style="display:flex;align-items:center"><div class="lab-b">车辆控制</div><div style="margin-left:auto;font-size:11px;color:#76869D">长按自定义</div></div>
       <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;flex:1">
         <div class="key"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10" width="15" height="10" rx="2.6" fill="none" stroke="#C3D0E4" stroke-width="1.7"/><path d="M8 10V7.6a4 4 0 018 0V10" fill="none" stroke="#C3D0E4" stroke-width="1.7" stroke-linecap="round"/></svg><div style="font-size:11px;color:#76869D">车门锁</div><div style="font-size:12px;font-weight:600;color:#C3D0E4">—</div></div><div class="key"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16.5h18" stroke="#C3D0E4" stroke-width="1.7" stroke-linecap="round"/><path d="M5.2 16.5V9.6A2.6 2.6 0 017.8 7h8.4a2.6 2.6 0 012.6 2.6v6.9" fill="none" stroke="#C3D0E4" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.6 7V5.4h4.8V7" stroke="#C3D0E4" stroke-width="1.7"/></svg><div style="font-size:11px;color:#76869D">后备箱</div><div style="font-size:12px;font-weight:600;color:#C3D0E4">—</div></div><div class="key"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="13" rx="2.6" fill="none" stroke="#C3D0E4" stroke-width="1.7"/><path d="M12 5.5v13" stroke="#C3D0E4" stroke-width="1.6"/></svg><div style="font-size:11px;color:#76869D">车窗</div><div style="font-size:12px;font-weight:600;color:#C3D0E4">—</div></div><div class="key"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="#C3D0E4" stroke-width="1.7"/><path d="M12 4.6v2M12 17.4v2M4.6 12h2M17.4 12h2M6.6 6.6l1.4 1.4M16 16l1.4 1.4M17.4 6.6L16 8M8 16l-1.4 1.4" stroke="#C3D0E4" stroke-width="1.6" stroke-linecap="round"/></svg><div style="font-size:11px;color:#76869D">设置</div><div style="font-size:12px;font-weight:600;color:#C3D0E4">车辆</div></div>
       </div>
     </div>
+    </div>
   </div>
 </div></div></section>
 <section class="wrap"><div class="lbl">1/3 · 浅色</div>
-<div class="frame" data-w="610" data-h="942" style="width:610px;height:942px"><div style="width:610px;height:942px;box-sizing:border-box;padding:14px;background:#F3F6FA;display:flex;flex-direction:column;gap:12px">
-  <div style="flex:1;display:grid;grid-template-rows:repeat(4,minmax(0,1fr));gap:12px;min-height:0">
-    <div class="card" style="padding:13px 16px;display:flex;flex-direction:column;gap:9px">
-      <div style="display:flex;align-items:center;gap:7px">
+<div class="frame" data-w="610" data-h="942" style="width:610px;height:942px"><div style="width:610px;height:942px;box-sizing:border-box;padding:13px;background:#F3F6FA;display:flex;flex-direction:column;min-height:0">
+  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.15fr .95fr .8fr;gap:11px;min-height:0">
+    <div class="card" style="padding:13px 15px;display:flex;flex-direction:column;gap:9px">
+      <div style="display:flex;align-items:center;gap:6px">
         <div class="lab-b">能量</div>
-        <div style="background:#EFF3F9;border:1px solid #DCE4EE;border-radius:999px;padding:3px 11px;font-size:11px;color:#3A4859">EV</div>
-        <div style="background:#E7F5EE;border:1px solid #BFE3D2;border-radius:999px;padding:3px 11px;font-size:11px;color:#0B7D49;display:flex;align-items:center;gap:4px"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h5l-1 8 8-12h-5z" fill="#10A05E"/></svg>电驱</div>
-      </div>
-      <div style="display:flex;gap:18px">
-        <div style="flex:1;min-width:0">
-          <div style="display:flex;align-items:baseline;gap:8px">
-            <span style="font-size:10px;color:#6E7E94">电量</span>
-            <span class="num" style="font-size:25px;font-weight:660;color:#0B7D49">35%</span>
-          </div>
-          <div style="height:7px;border-radius:4px;background:#EEF2F7;overflow:hidden;margin-top:5px">
-            <div style="width:35%;height:100%;background:#10A05E"></div>
-          </div>
-        </div>
-        <div style="flex:1;min-width:0">
-          <div style="display:flex;align-items:baseline;gap:8px">
-            <span style="font-size:10px;color:#6E7E94">油量</span>
-            <span class="num" style="font-size:25px;font-weight:660;color:#B4650A">57%</span>
-          </div>
-          <div style="height:7px;border-radius:4px;background:#EEF2F7;overflow:hidden;margin-top:5px">
-            <div style="width:57%;height:100%;background:#D98214"></div>
-          </div>
+        <div style="margin-left:auto;display:flex;gap:5px">
+          <div style="background:#EFF3F9;border:1px solid #DCE4EE;border-radius:999px;padding:2px 9px;font-size:10px;color:#3A4859">EV</div>
+          <div style="background:#E7F5EE;border:1px solid #BFE3D2;border-radius:999px;padding:2px 9px;font-size:10px;color:#0B7D49;display:flex;align-items:center;gap:3px"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h5l-1 8 8-12h-5z" fill="#10A05E"/></svg>电驱</div>
         </div>
       </div>
-      <div style="display:flex;gap:22px;margin-top:auto">
-        <div><div style="font-size:10px;color:#6E7E94">总里程</div><div class="num" style="font-size:11px;font-weight:600;color:#16202E">94956 km</div></div>
-        <div><div style="font-size:10px;color:#6E7E94">EV 里程</div><div class="num" style="font-size:11px;font-weight:600;color:#16202E">— km</div></div>
-        <div><div style="font-size:10px;color:#6E7E94">综合续航</div><div class="num" style="font-size:11px;font-weight:600;color:#16202E">649 km</div></div>
+      <div>
+        <div style="display:flex;align-items:baseline;gap:7px"><span style="font-size:10px;color:#6E7E94">电量</span><span class="num" style="font-size:26px;font-weight:660;color:#0B7D49">35%</span></div>
+        <div style="height:7px;border-radius:4px;background:#EEF2F7;overflow:hidden;margin-top:4px"><div style="width:35%;height:100%;background:#10A05E"></div></div>
+      </div>
+      <div>
+        <div style="display:flex;align-items:baseline;gap:7px"><span style="font-size:10px;color:#6E7E94">油量</span><span class="num" style="font-size:26px;font-weight:660;color:#B4650A">57%</span></div>
+        <div style="height:7px;border-radius:4px;background:#EEF2F7;overflow:hidden;margin-top:4px"><div style="width:57%;height:100%;background:#D98214"></div></div>
       </div>
     </div>
-
-    <div class="card" style="padding:12px 16px;display:flex;flex-direction:column;gap:8px">
-      <div style="display:flex;align-items:center;gap:8px">
-        <div class="lab-b">状态</div>
-        <div style="display:flex;align-items:center;gap:5px;margin-left:auto"><span style="width:6px;height:6px;border-radius:50%;background:#10A05E"></span><span style="font-size:10px;color:#0B7D49">正常</span></div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:6px">
-      <div style="display:flex;align-items:center">
-        <span style="font-size:10px;color:#6E7E94;width:26px">左前</span>
-        <span class="num" style="font-size:11px;color:#6E7E94">32°</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:24px;font-weight:660;color:#16202E">264</span>
-        <span style="width:28px"></span>
-        <span class="num" style="font-size:24px;font-weight:660;color:#16202E">269</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:11px;color:#6E7E94">31°</span>
-        <span style="font-size:10px;color:#6E7E94;width:26px;text-align:right">右前</span>
-      </div>
-      <div style="display:flex;align-items:center">
-        <span style="font-size:10px;color:#6E7E94;width:26px">左后</span>
-        <span class="num" style="font-size:11px;color:#6E7E94">33°</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:24px;font-weight:660;color:#B4650A">259</span>
-        <span style="width:28px"></span>
-        <span class="num" style="font-size:24px;font-weight:660;color:#B4650A">259</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:11px;color:#6E7E94">34°</span>
-        <span style="font-size:10px;color:#6E7E94;width:26px;text-align:right">右后</span>
-      </div>
-      </div>
-      <div style="height:1px;background:#E2E8F1"></div>
-      <div style="display:flex;flex-wrap:wrap;gap:10px">
-        <div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:10px;color:#6E7E94;width:40px">温度</span><span class="num" style="font-size:16px;font-weight:660;color:#16202E">35°C</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:10px;color:#6E7E94;width:40px">12V</span><span class="num" style="font-size:16px;font-weight:660;color:#16202E">13.6V</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:10px;color:#6E7E94;width:40px">健康度</span><span class="num" style="font-size:16px;font-weight:660;color:#16202E">100%</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:10px;color:#6E7E94;width:40px">压差</span><span class="num" style="font-size:16px;font-weight:660;color:#16202E">0mV</span></div>
+    <div class="card" style="padding:13px 15px;display:flex;flex-direction:column;gap:4px">
+      <div class="lab-b" style="margin-bottom:2px">电池</div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:10px;color:#6E7E94">温度</span><span class="num" style="font-size:17px;font-weight:660;color:#16202E;margin-left:auto">35°C</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:10px;color:#6E7E94">12V</span><span class="num" style="font-size:17px;font-weight:660;color:#16202E;margin-left:auto">13.6V</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:10px;color:#6E7E94">健康度</span><span class="num" style="font-size:17px;font-weight:660;color:#16202E;margin-left:auto">100%</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:10px;color:#6E7E94">压差</span><span class="num" style="font-size:17px;font-weight:660;color:#16202E;margin-left:auto">0mV</span></div>
+    </div>
+    <div class="card" style="padding:13px 15px;display:flex;flex-direction:column;gap:6px">
+      <div style="display:flex;align-items:center"><div class="lab-b">胎压</div><div style="margin-left:auto;font-size:10px;color:#6E7E94">kPa · °C</div></div>
+      <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:4px">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:25px;font-weight:660;color:#16202E">264</div>
+          <div class="num" style="font-size:11px;color:#6E7E94">32°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:25px;font-weight:660;color:#16202E">269</div>
+          <div class="num" style="font-size:11px;color:#6E7E94">31°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:25px;font-weight:660;color:#16202E">259</div>
+          <div class="num" style="font-size:11px;color:#6E7E94">33°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:25px;font-weight:660;color:#C0392B">259</div>
+          <div class="num" style="font-size:11px;color:#6E7E94">34°</div>
+        </div>
       </div>
     </div>
-
-    <div class="card" style="padding:13px 16px;display:flex;align-items:center;gap:13px">
-      <div style="width:64px;height:64px;border-radius:12px;background:#F5F8FC;border:1px solid #E2E8F1;flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6E7E94">封面</div>
+    <div class="card" style="padding:13px 15px;display:flex;align-items:center;gap:12px">
+      <div style="width:58px;height:58px;border-radius:12px;background:#F5F8FC;border:1px solid #E2E8F1;flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6E7E94">封面</div>
       <div style="flex:1;min-width:0">
         <div style="font-size:10px;color:#6E7E94">正在播放</div>
-        <div style="font-size:16px;font-weight:600;color:#16202E;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">未在播放</div>
+        <div style="font-size:15px;font-weight:600;color:#16202E;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">未在播放</div>
         <div style="height:4px;border-radius:2px;background:#EEF2F7;margin-top:8px"><div style="width:0%;height:100%;background:#10A05E;border-radius:2px"></div></div>
         <div class="num" style="font-size:10px;color:#6E7E94;margin-top:4px">00:00 / 00:00</div>
       </div>
-      <div style="display:flex;align-items:center;gap:10px;flex:none">
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h2.2v14H7zM19 5v14L9.6 12z" fill="#3A4859"/></svg>
-        <div style="width:40px;height:40px;border-radius:50%;background:#10A05E;display:flex;align-items:center;justify-content:center"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#FFFFFF"/></svg></div>
-        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.8 5H17v14h-2.2zM5 5v14l9.4-7z" fill="#3A4859"/></svg>
+      <div style="display:flex;align-items:center;gap:9px;flex:none">
+        <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h2.2v14H7zM19 5v14L9.6 12z" fill="#3A4859"/></svg>
+        <div style="width:38px;height:38px;border-radius:50%;background:#10A05E;display:flex;align-items:center;justify-content:center"><svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#FFFFFF"/></svg></div>
+        <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.8 5H17v14h-2.2zM5 5v14l9.4-7z" fill="#3A4859"/></svg>
       </div>
     </div>
-
-    <div class="card" style="padding:12px 16px;display:flex;flex-direction:column;gap:8px">
-      <div style="display:flex;align-items:center;gap:8px"><div class="lab-b">车辆控制</div><div style="font-size:11px;color:#6E7E94;margin-left:auto">长按自定义</div></div>
+    <div style="grid-column:span 2;min-height:0">
+    <div class="card" style="padding:13px 15px;display:flex;flex-direction:column;gap:8px">
+      <div style="display:flex;align-items:center"><div class="lab-b">车辆控制</div><div style="margin-left:auto;font-size:11px;color:#6E7E94">长按自定义</div></div>
       <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;flex:1">
         <div class="key"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10" width="15" height="10" rx="2.6" fill="none" stroke="#3A4859" stroke-width="1.7"/><path d="M8 10V7.6a4 4 0 018 0V10" fill="none" stroke="#3A4859" stroke-width="1.7" stroke-linecap="round"/></svg><div style="font-size:11px;color:#6E7E94">车门锁</div><div style="font-size:12px;font-weight:600;color:#3A4859">—</div></div><div class="key"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16.5h18" stroke="#3A4859" stroke-width="1.7" stroke-linecap="round"/><path d="M5.2 16.5V9.6A2.6 2.6 0 017.8 7h8.4a2.6 2.6 0 012.6 2.6v6.9" fill="none" stroke="#3A4859" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.6 7V5.4h4.8V7" stroke="#3A4859" stroke-width="1.7"/></svg><div style="font-size:11px;color:#6E7E94">后备箱</div><div style="font-size:12px;font-weight:600;color:#3A4859">—</div></div><div class="key"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="13" rx="2.6" fill="none" stroke="#3A4859" stroke-width="1.7"/><path d="M12 5.5v13" stroke="#3A4859" stroke-width="1.6"/></svg><div style="font-size:11px;color:#6E7E94">车窗</div><div style="font-size:12px;font-weight:600;color:#3A4859">—</div></div><div class="key"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="#3A4859" stroke-width="1.7"/><path d="M12 4.6v2M12 17.4v2M4.6 12h2M17.4 12h2M6.6 6.6l1.4 1.4M16 16l1.4 1.4M17.4 6.6L16 8M8 16l-1.4 1.4" stroke="#3A4859" stroke-width="1.6" stroke-linecap="round"/></svg><div style="font-size:11px;color:#6E7E94">设置</div><div style="font-size:12px;font-weight:600;color:#3A4859">车辆</div></div>
       </div>
     </div>
+    </div>
   </div>
 </div></div></section>
 <section class="wrap"><div class="lbl">2/3 · 深色</div>
-<div class="frame" data-w="1220" data-h="942" style="width:1220px;height:942px"><div style="width:1220px;height:942px;box-sizing:border-box;padding:22px;background:#070A0F;display:flex;flex-direction:column;gap:16px">
-  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:16px;min-height:0">
-    <div class="card" style="padding:22px 26px;display:flex;flex-direction:column;gap:14px">
-      <div style="display:flex;align-items:center;gap:7px">
+<div class="frame" data-w="1220" data-h="942" style="width:1220px;height:942px"><div style="width:1220px;height:942px;box-sizing:border-box;padding:20px;background:#070A0F;display:flex;flex-direction:column;min-height:0">
+  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr .85fr 1fr;gap:16px;min-height:0">
+    <div class="card" style="padding:20px 22px;display:flex;flex-direction:column;gap:13px">
+      <div style="display:flex;align-items:center;gap:6px">
         <div class="lab-b">能量</div>
-        <div style="background:#131A24;border:1px solid #24303F;border-radius:999px;padding:3px 11px;font-size:13px;color:#C3D0E4">EV</div>
-        <div style="background:#0E2A20;border:1px solid #2C6B4E;border-radius:999px;padding:3px 11px;font-size:13px;color:#7DE8B4;display:flex;align-items:center;gap:4px"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h5l-1 8 8-12h-5z" fill="#57E39B"/></svg>电驱</div>
-      </div>
-      <div style="display:flex;gap:30px">
-        <div style="flex:1;min-width:0">
-          <div style="display:flex;align-items:baseline;gap:8px">
-            <span style="font-size:12px;color:#76869D">电量</span>
-            <span class="num" style="font-size:34px;font-weight:660;color:#7DE8B4">35%</span>
-          </div>
-          <div style="height:9px;border-radius:4px;background:#161C25;overflow:hidden;margin-top:7px">
-            <div style="width:35%;height:100%;background:#57E39B"></div>
-          </div>
-        </div>
-        <div style="flex:1;min-width:0">
-          <div style="display:flex;align-items:baseline;gap:8px">
-            <span style="font-size:12px;color:#76869D">油量</span>
-            <span class="num" style="font-size:34px;font-weight:660;color:#FFC978">57%</span>
-          </div>
-          <div style="height:9px;border-radius:4px;background:#161C25;overflow:hidden;margin-top:7px">
-            <div style="width:57%;height:100%;background:#FFB454"></div>
-          </div>
+        <div style="margin-left:auto;display:flex;gap:5px">
+          <div style="background:#131A24;border:1px solid #24303F;border-radius:999px;padding:2px 9px;font-size:12px;color:#C3D0E4">EV</div>
+          <div style="background:#0E2A20;border:1px solid #2C6B4E;border-radius:999px;padding:2px 9px;font-size:12px;color:#7DE8B4;display:flex;align-items:center;gap:3px"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h5l-1 8 8-12h-5z" fill="#57E39B"/></svg>电驱</div>
         </div>
       </div>
-      <div style="display:flex;gap:40px;margin-top:auto">
-        <div><div style="font-size:12px;color:#76869D">总里程</div><div class="num" style="font-size:14px;font-weight:600;color:#EAF0FA">94956 km</div></div>
-        <div><div style="font-size:12px;color:#76869D">EV 里程</div><div class="num" style="font-size:14px;font-weight:600;color:#EAF0FA">— km</div></div>
-        <div><div style="font-size:12px;color:#76869D">综合续航</div><div class="num" style="font-size:14px;font-weight:600;color:#EAF0FA">649 km</div></div>
+      <div>
+        <div style="display:flex;align-items:baseline;gap:7px"><span style="font-size:12px;color:#76869D">电量</span><span class="num" style="font-size:34px;font-weight:660;color:#7DE8B4">35%</span></div>
+        <div style="height:9px;border-radius:4px;background:#161C25;overflow:hidden;margin-top:6px"><div style="width:35%;height:100%;background:#57E39B"></div></div>
+      </div>
+      <div>
+        <div style="display:flex;align-items:baseline;gap:7px"><span style="font-size:12px;color:#76869D">油量</span><span class="num" style="font-size:34px;font-weight:660;color:#FFC978">57%</span></div>
+        <div style="height:9px;border-radius:4px;background:#161C25;overflow:hidden;margin-top:6px"><div style="width:57%;height:100%;background:#FFB454"></div></div>
       </div>
     </div>
-
-    <div class="card" style="padding:20px 26px;display:flex;flex-direction:column;gap:12px">
-      <div style="display:flex;align-items:center;gap:8px">
-        <div class="lab-b">状态</div>
-        <div style="display:flex;align-items:center;gap:5px;margin-left:auto"><span style="width:6px;height:6px;border-radius:50%;background:#57E39B"></span><span style="font-size:12px;color:#7DE8B4">正常</span></div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:9px">
-      <div style="display:flex;align-items:center">
-        <span style="font-size:12px;color:#76869D;width:36px">左前</span>
-        <span class="num" style="font-size:13px;color:#76869D">32°</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:32px;font-weight:660;color:#EAF0FA">264</span>
-        <span style="width:44px"></span>
-        <span class="num" style="font-size:32px;font-weight:660;color:#EAF0FA">269</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:13px;color:#76869D">31°</span>
-        <span style="font-size:12px;color:#76869D;width:36px;text-align:right">右前</span>
-      </div>
-      <div style="display:flex;align-items:center">
-        <span style="font-size:12px;color:#76869D;width:36px">左后</span>
-        <span class="num" style="font-size:13px;color:#76869D">33°</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:32px;font-weight:660;color:#FFC978">259</span>
-        <span style="width:44px"></span>
-        <span class="num" style="font-size:32px;font-weight:660;color:#FFC978">259</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:13px;color:#76869D">34°</span>
-        <span style="font-size:12px;color:#76869D;width:36px;text-align:right">右后</span>
-      </div>
-      </div>
-      <div style="height:1px;background:#18222F"></div>
-      <div style="display:flex;flex-wrap:wrap;gap:22px">
-        <div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:12px;color:#76869D;width:56px">温度</span><span class="num" style="font-size:22px;font-weight:660;color:#EAF0FA">35°C</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:12px;color:#76869D;width:56px">12V</span><span class="num" style="font-size:22px;font-weight:660;color:#EAF0FA">13.6V</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:12px;color:#76869D;width:56px">健康度</span><span class="num" style="font-size:22px;font-weight:660;color:#EAF0FA">100%</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:12px;color:#76869D;width:56px">压差</span><span class="num" style="font-size:22px;font-weight:660;color:#EAF0FA">0mV</span></div>
+    <div class="card" style="padding:20px 22px;display:flex;flex-direction:column;gap:7px">
+      <div class="lab-b" style="margin-bottom:4px">电池</div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:12px;color:#76869D">温度</span><span class="num" style="font-size:24px;font-weight:660;color:#EAF0FA;margin-left:auto">35°C</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:12px;color:#76869D">12V</span><span class="num" style="font-size:24px;font-weight:660;color:#EAF0FA;margin-left:auto">13.6V</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:12px;color:#76869D">健康度</span><span class="num" style="font-size:24px;font-weight:660;color:#EAF0FA;margin-left:auto">100%</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:12px;color:#76869D">压差</span><span class="num" style="font-size:24px;font-weight:660;color:#EAF0FA;margin-left:auto">0mV</span></div>
+    </div>
+    <div class="card" style="padding:20px 22px;display:flex;flex-direction:column;gap:10px">
+      <div style="display:flex;align-items:center"><div class="lab-b">胎压</div><div style="margin-left:auto;font-size:12px;color:#76869D">kPa · °C</div></div>
+      <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:34px;font-weight:660;color:#EAF0FA">264</div>
+          <div class="num" style="font-size:13px;color:#76869D">32°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:34px;font-weight:660;color:#EAF0FA">269</div>
+          <div class="num" style="font-size:13px;color:#76869D">31°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:34px;font-weight:660;color:#EAF0FA">259</div>
+          <div class="num" style="font-size:13px;color:#76869D">33°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:34px;font-weight:660;color:#FF6B6B">259</div>
+          <div class="num" style="font-size:13px;color:#76869D">34°</div>
+        </div>
       </div>
     </div>
-
-    <div class="card" style="padding:22px 26px;display:flex;align-items:center;gap:22px">
-      <div style="width:112px;height:112px;border-radius:12px;background:#101822;border:1px solid #18222F;flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;color:#76869D">封面</div>
+    <div class="card" style="padding:20px 22px;display:flex;align-items:center;gap:20px">
+      <div style="width:104px;height:104px;border-radius:12px;background:#101822;border:1px solid #18222F;flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;color:#76869D">封面</div>
       <div style="flex:1;min-width:0">
         <div style="font-size:12px;color:#76869D">正在播放</div>
-        <div style="font-size:26px;font-weight:600;color:#EAF0FA;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">未在播放</div>
+        <div style="font-size:24px;font-weight:600;color:#EAF0FA;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">未在播放</div>
         <div style="height:4px;border-radius:2px;background:#161C25;margin-top:14px"><div style="width:0%;height:100%;background:#57E39B;border-radius:2px"></div></div>
         <div class="num" style="font-size:10px;color:#76869D;margin-top:4px">00:00 / 00:00</div>
       </div>
-      <div style="display:flex;align-items:center;gap:16px;flex:none">
-        <svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h2.2v14H7zM19 5v14L9.6 12z" fill="#C3D0E4"/></svg>
-        <div style="width:62px;height:62px;border-radius:50%;background:#57E39B;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#FFFFFF"/></svg></div>
-        <svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.8 5H17v14h-2.2zM5 5v14l9.4-7z" fill="#C3D0E4"/></svg>
+      <div style="display:flex;align-items:center;gap:15px;flex:none">
+        <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h2.2v14H7zM19 5v14L9.6 12z" fill="#C3D0E4"/></svg>
+        <div style="width:58px;height:58px;border-radius:50%;background:#57E39B;display:flex;align-items:center;justify-content:center"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#FFFFFF"/></svg></div>
+        <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.8 5H17v14h-2.2zM5 5v14l9.4-7z" fill="#C3D0E4"/></svg>
       </div>
     </div>
-
-    <div class="card" style="padding:20px 26px;display:flex;flex-direction:column;gap:12px">
-      <div style="display:flex;align-items:center;gap:8px"><div class="lab-b">车辆控制</div><div style="font-size:12px;color:#76869D;margin-left:auto">长按自定义</div></div>
+    <div style="grid-column:span 2;min-height:0">
+    <div class="card" style="padding:20px 22px;display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;align-items:center"><div class="lab-b">车辆控制</div><div style="margin-left:auto;font-size:12px;color:#76869D">长按自定义</div></div>
       <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;flex:1">
         <div class="key"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10" width="15" height="10" rx="2.6" fill="none" stroke="#C3D0E4" stroke-width="1.7"/><path d="M8 10V7.6a4 4 0 018 0V10" fill="none" stroke="#C3D0E4" stroke-width="1.7" stroke-linecap="round"/></svg><div style="font-size:12px;color:#76869D">车门锁</div><div style="font-size:15px;font-weight:600;color:#C3D0E4">—</div></div><div class="key"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16.5h18" stroke="#C3D0E4" stroke-width="1.7" stroke-linecap="round"/><path d="M5.2 16.5V9.6A2.6 2.6 0 017.8 7h8.4a2.6 2.6 0 012.6 2.6v6.9" fill="none" stroke="#C3D0E4" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.6 7V5.4h4.8V7" stroke="#C3D0E4" stroke-width="1.7"/></svg><div style="font-size:12px;color:#76869D">后备箱</div><div style="font-size:15px;font-weight:600;color:#C3D0E4">—</div></div><div class="key"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="13" rx="2.6" fill="none" stroke="#C3D0E4" stroke-width="1.7"/><path d="M12 5.5v13" stroke="#C3D0E4" stroke-width="1.6"/></svg><div style="font-size:12px;color:#76869D">车窗</div><div style="font-size:15px;font-weight:600;color:#C3D0E4">—</div></div><div class="key"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="#C3D0E4" stroke-width="1.7"/><path d="M12 4.6v2M12 17.4v2M4.6 12h2M17.4 12h2M6.6 6.6l1.4 1.4M16 16l1.4 1.4M17.4 6.6L16 8M8 16l-1.4 1.4" stroke="#C3D0E4" stroke-width="1.6" stroke-linecap="round"/></svg><div style="font-size:12px;color:#76869D">设置</div><div style="font-size:15px;font-weight:600;color:#C3D0E4">车辆</div></div>
       </div>
     </div>
+    </div>
   </div>
 </div></div></section>
 <section class="wrap"><div class="lbl">2/3 · 浅色</div>
-<div class="frame" data-w="1220" data-h="942" style="width:1220px;height:942px"><div style="width:1220px;height:942px;box-sizing:border-box;padding:22px;background:#F3F6FA;display:flex;flex-direction:column;gap:16px">
-  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:16px;min-height:0">
-    <div class="card" style="padding:22px 26px;display:flex;flex-direction:column;gap:14px">
-      <div style="display:flex;align-items:center;gap:7px">
+<div class="frame" data-w="1220" data-h="942" style="width:1220px;height:942px"><div style="width:1220px;height:942px;box-sizing:border-box;padding:20px;background:#F3F6FA;display:flex;flex-direction:column;min-height:0">
+  <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr .85fr 1fr;gap:16px;min-height:0">
+    <div class="card" style="padding:20px 22px;display:flex;flex-direction:column;gap:13px">
+      <div style="display:flex;align-items:center;gap:6px">
         <div class="lab-b">能量</div>
-        <div style="background:#EFF3F9;border:1px solid #DCE4EE;border-radius:999px;padding:3px 11px;font-size:13px;color:#3A4859">EV</div>
-        <div style="background:#E7F5EE;border:1px solid #BFE3D2;border-radius:999px;padding:3px 11px;font-size:13px;color:#0B7D49;display:flex;align-items:center;gap:4px"><svg width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h5l-1 8 8-12h-5z" fill="#10A05E"/></svg>电驱</div>
-      </div>
-      <div style="display:flex;gap:30px">
-        <div style="flex:1;min-width:0">
-          <div style="display:flex;align-items:baseline;gap:8px">
-            <span style="font-size:12px;color:#6E7E94">电量</span>
-            <span class="num" style="font-size:34px;font-weight:660;color:#0B7D49">35%</span>
-          </div>
-          <div style="height:9px;border-radius:4px;background:#EEF2F7;overflow:hidden;margin-top:7px">
-            <div style="width:35%;height:100%;background:#10A05E"></div>
-          </div>
-        </div>
-        <div style="flex:1;min-width:0">
-          <div style="display:flex;align-items:baseline;gap:8px">
-            <span style="font-size:12px;color:#6E7E94">油量</span>
-            <span class="num" style="font-size:34px;font-weight:660;color:#B4650A">57%</span>
-          </div>
-          <div style="height:9px;border-radius:4px;background:#EEF2F7;overflow:hidden;margin-top:7px">
-            <div style="width:57%;height:100%;background:#D98214"></div>
-          </div>
+        <div style="margin-left:auto;display:flex;gap:5px">
+          <div style="background:#EFF3F9;border:1px solid #DCE4EE;border-radius:999px;padding:2px 9px;font-size:12px;color:#3A4859">EV</div>
+          <div style="background:#E7F5EE;border:1px solid #BFE3D2;border-radius:999px;padding:2px 9px;font-size:12px;color:#0B7D49;display:flex;align-items:center;gap:3px"><svg width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L5 14h5l-1 8 8-12h-5z" fill="#10A05E"/></svg>电驱</div>
         </div>
       </div>
-      <div style="display:flex;gap:40px;margin-top:auto">
-        <div><div style="font-size:12px;color:#6E7E94">总里程</div><div class="num" style="font-size:14px;font-weight:600;color:#16202E">94956 km</div></div>
-        <div><div style="font-size:12px;color:#6E7E94">EV 里程</div><div class="num" style="font-size:14px;font-weight:600;color:#16202E">— km</div></div>
-        <div><div style="font-size:12px;color:#6E7E94">综合续航</div><div class="num" style="font-size:14px;font-weight:600;color:#16202E">649 km</div></div>
+      <div>
+        <div style="display:flex;align-items:baseline;gap:7px"><span style="font-size:12px;color:#6E7E94">电量</span><span class="num" style="font-size:34px;font-weight:660;color:#0B7D49">35%</span></div>
+        <div style="height:9px;border-radius:4px;background:#EEF2F7;overflow:hidden;margin-top:6px"><div style="width:35%;height:100%;background:#10A05E"></div></div>
+      </div>
+      <div>
+        <div style="display:flex;align-items:baseline;gap:7px"><span style="font-size:12px;color:#6E7E94">油量</span><span class="num" style="font-size:34px;font-weight:660;color:#B4650A">57%</span></div>
+        <div style="height:9px;border-radius:4px;background:#EEF2F7;overflow:hidden;margin-top:6px"><div style="width:57%;height:100%;background:#D98214"></div></div>
       </div>
     </div>
-
-    <div class="card" style="padding:20px 26px;display:flex;flex-direction:column;gap:12px">
-      <div style="display:flex;align-items:center;gap:8px">
-        <div class="lab-b">状态</div>
-        <div style="display:flex;align-items:center;gap:5px;margin-left:auto"><span style="width:6px;height:6px;border-radius:50%;background:#10A05E"></span><span style="font-size:12px;color:#0B7D49">正常</span></div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:9px">
-      <div style="display:flex;align-items:center">
-        <span style="font-size:12px;color:#6E7E94;width:36px">左前</span>
-        <span class="num" style="font-size:13px;color:#6E7E94">32°</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:32px;font-weight:660;color:#16202E">264</span>
-        <span style="width:44px"></span>
-        <span class="num" style="font-size:32px;font-weight:660;color:#16202E">269</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:13px;color:#6E7E94">31°</span>
-        <span style="font-size:12px;color:#6E7E94;width:36px;text-align:right">右前</span>
-      </div>
-      <div style="display:flex;align-items:center">
-        <span style="font-size:12px;color:#6E7E94;width:36px">左后</span>
-        <span class="num" style="font-size:13px;color:#6E7E94">33°</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:32px;font-weight:660;color:#B4650A">259</span>
-        <span style="width:44px"></span>
-        <span class="num" style="font-size:32px;font-weight:660;color:#B4650A">259</span>
-        <span style="flex:1"></span>
-        <span class="num" style="font-size:13px;color:#6E7E94">34°</span>
-        <span style="font-size:12px;color:#6E7E94;width:36px;text-align:right">右后</span>
-      </div>
-      </div>
-      <div style="height:1px;background:#E2E8F1"></div>
-      <div style="display:flex;flex-wrap:wrap;gap:22px">
-        <div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:12px;color:#6E7E94;width:56px">温度</span><span class="num" style="font-size:22px;font-weight:660;color:#16202E">35°C</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:12px;color:#6E7E94;width:56px">12V</span><span class="num" style="font-size:22px;font-weight:660;color:#16202E">13.6V</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:12px;color:#6E7E94;width:56px">健康度</span><span class="num" style="font-size:22px;font-weight:660;color:#16202E">100%</span></div><div style="display:flex;align-items:baseline;gap:6px"><span style="font-size:12px;color:#6E7E94;width:56px">压差</span><span class="num" style="font-size:22px;font-weight:660;color:#16202E">0mV</span></div>
+    <div class="card" style="padding:20px 22px;display:flex;flex-direction:column;gap:7px">
+      <div class="lab-b" style="margin-bottom:4px">电池</div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:12px;color:#6E7E94">温度</span><span class="num" style="font-size:24px;font-weight:660;color:#16202E;margin-left:auto">35°C</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:12px;color:#6E7E94">12V</span><span class="num" style="font-size:24px;font-weight:660;color:#16202E;margin-left:auto">13.6V</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:12px;color:#6E7E94">健康度</span><span class="num" style="font-size:24px;font-weight:660;color:#16202E;margin-left:auto">100%</span></div>
+      <div style="display:flex;align-items:baseline"><span style="font-size:12px;color:#6E7E94">压差</span><span class="num" style="font-size:24px;font-weight:660;color:#16202E;margin-left:auto">0mV</span></div>
+    </div>
+    <div class="card" style="padding:20px 22px;display:flex;flex-direction:column;gap:10px">
+      <div style="display:flex;align-items:center"><div class="lab-b">胎压</div><div style="margin-left:auto;font-size:12px;color:#6E7E94">kPa · °C</div></div>
+      <div style="flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:8px">
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:34px;font-weight:660;color:#16202E">264</div>
+          <div class="num" style="font-size:13px;color:#6E7E94">32°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:34px;font-weight:660;color:#16202E">269</div>
+          <div class="num" style="font-size:13px;color:#6E7E94">31°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:34px;font-weight:660;color:#16202E">259</div>
+          <div class="num" style="font-size:13px;color:#6E7E94">33°</div>
+        </div>
+        <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px">
+          <div class="num" style="font-size:34px;font-weight:660;color:#C0392B">259</div>
+          <div class="num" style="font-size:13px;color:#6E7E94">34°</div>
+        </div>
       </div>
     </div>
-
-    <div class="card" style="padding:22px 26px;display:flex;align-items:center;gap:22px">
-      <div style="width:112px;height:112px;border-radius:12px;background:#F5F8FC;border:1px solid #E2E8F1;flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6E7E94">封面</div>
+    <div class="card" style="padding:20px 22px;display:flex;align-items:center;gap:20px">
+      <div style="width:104px;height:104px;border-radius:12px;background:#F5F8FC;border:1px solid #E2E8F1;flex:none;display:flex;align-items:center;justify-content:center;font-size:11px;color:#6E7E94">封面</div>
       <div style="flex:1;min-width:0">
         <div style="font-size:12px;color:#6E7E94">正在播放</div>
-        <div style="font-size:26px;font-weight:600;color:#16202E;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">未在播放</div>
+        <div style="font-size:24px;font-weight:600;color:#16202E;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">未在播放</div>
         <div style="height:4px;border-radius:2px;background:#EEF2F7;margin-top:14px"><div style="width:0%;height:100%;background:#10A05E;border-radius:2px"></div></div>
         <div class="num" style="font-size:10px;color:#6E7E94;margin-top:4px">00:00 / 00:00</div>
       </div>
-      <div style="display:flex;align-items:center;gap:16px;flex:none">
-        <svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h2.2v14H7zM19 5v14L9.6 12z" fill="#3A4859"/></svg>
-        <div style="width:62px;height:62px;border-radius:50%;background:#10A05E;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#FFFFFF"/></svg></div>
-        <svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.8 5H17v14h-2.2zM5 5v14l9.4-7z" fill="#3A4859"/></svg>
+      <div style="display:flex;align-items:center;gap:15px;flex:none">
+        <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h2.2v14H7zM19 5v14L9.6 12z" fill="#3A4859"/></svg>
+        <div style="width:58px;height:58px;border-radius:50%;background:#10A05E;display:flex;align-items:center;justify-content:center"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z" fill="#FFFFFF"/></svg></div>
+        <svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.8 5H17v14h-2.2zM5 5v14l9.4-7z" fill="#3A4859"/></svg>
       </div>
     </div>
-
-    <div class="card" style="padding:20px 26px;display:flex;flex-direction:column;gap:12px">
-      <div style="display:flex;align-items:center;gap:8px"><div class="lab-b">车辆控制</div><div style="font-size:12px;color:#6E7E94;margin-left:auto">长按自定义</div></div>
+    <div style="grid-column:span 2;min-height:0">
+    <div class="card" style="padding:20px 22px;display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;align-items:center"><div class="lab-b">车辆控制</div><div style="margin-left:auto;font-size:12px;color:#6E7E94">长按自定义</div></div>
       <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;flex:1">
         <div class="key"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.5" y="10" width="15" height="10" rx="2.6" fill="none" stroke="#3A4859" stroke-width="1.7"/><path d="M8 10V7.6a4 4 0 018 0V10" fill="none" stroke="#3A4859" stroke-width="1.7" stroke-linecap="round"/></svg><div style="font-size:12px;color:#6E7E94">车门锁</div><div style="font-size:15px;font-weight:600;color:#3A4859">—</div></div><div class="key"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16.5h18" stroke="#3A4859" stroke-width="1.7" stroke-linecap="round"/><path d="M5.2 16.5V9.6A2.6 2.6 0 017.8 7h8.4a2.6 2.6 0 012.6 2.6v6.9" fill="none" stroke="#3A4859" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.6 7V5.4h4.8V7" stroke="#3A4859" stroke-width="1.7"/></svg><div style="font-size:12px;color:#6E7E94">后备箱</div><div style="font-size:15px;font-weight:600;color:#3A4859">—</div></div><div class="key"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="13" rx="2.6" fill="none" stroke="#3A4859" stroke-width="1.7"/><path d="M12 5.5v13" stroke="#3A4859" stroke-width="1.6"/></svg><div style="font-size:12px;color:#6E7E94">车窗</div><div style="font-size:15px;font-weight:600;color:#3A4859">—</div></div><div class="key"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="none" stroke="#3A4859" stroke-width="1.7"/><path d="M12 4.6v2M12 17.4v2M4.6 12h2M17.4 12h2M6.6 6.6l1.4 1.4M16 16l1.4 1.4M17.4 6.6L16 8M8 16l-1.4 1.4" stroke="#3A4859" stroke-width="1.6" stroke-linecap="round"/></svg><div style="font-size:12px;color:#6E7E94">设置</div><div style="font-size:15px;font-weight:600;color:#3A4859">车辆</div></div>
       </div>
+    </div>
     </div>
   </div>
 </div></div></section>
